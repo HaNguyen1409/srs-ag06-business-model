@@ -1,0 +1,33 @@
+{
+  "$schema_version": 1,
+  "name": "srs-ag06-business-model",
+  "version": "1.4.2",
+  "node_id": "AG-06",
+  "kind": "agent",
+  "summary": "Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); áp…",
+  "repository": "https://github.com/HaNguyen1409/srs-ag06-business-model",
+  "license": "MIT",
+  "interface": {
+    "contract": "SKILL.md — đầu vào/đầu ra là tài liệu Markdown/JSON mô tả trong skill; không gọi trực tiếp skill khác",
+    "output_artifact": null,
+    "sop_steps": [
+      {
+        "step": "9",
+        "title": "Mô hình nghiệp vụ + danh sách UC + nhận diện thực thể (không viết luồng, KHÔNG dựng data model đầy đủ)",
+        "type": "Agent",
+        "receives_from": "B5, (B8); vòng ≥ 2: B17",
+        "sends_to": "B9a, B10"
+      }
+    ]
+  },
+  "upstream": {
+    "srs-ag05-feature-matrix": "^2.0.0",
+    "srs-ag09-demo-feedback-triage": "^1.0.0"
+  },
+  "downstream": [
+    "srs-agbp-bpmn-process",
+    "srs-ag10-functional-spec"
+  ],
+  "orchestrates": {},
+  "runtime": null
+}
