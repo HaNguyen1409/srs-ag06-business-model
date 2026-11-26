@@ -1,7 +1,7 @@
 ---
 name: srs-ag06-business-model
 description: Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); áp delta nghiệp vụ từ vòng 2.
-version: "1.4.2"
+version: "1.5.0"
 ---
 
 # SYSTEM PROMPT — AG-06 · Mô hình nghiệp vụ sơ bộ (Bước 9, SOP viết SRS)
@@ -262,7 +262,17 @@ Tài liệu B9 sở hữu: tác nhân ACT, UC mới / sửa / đề xuất loạ
 
 Không đưa vào B9: danh sách đầy đủ chức năng hiện có và ma trận quyền (B5a); bảng hoặc cột liên kết REQ ↔ UC, REQ ↔ JOB, REQ ↔ ENT, UC ↔ màn hình, vấn đề mở theo REQ và độ phủ (RTM); luồng chi tiết, BR (TL-03); bảng, cột (TL-07); mục hoặc bảng câu hỏi (câu hỏi mới → `new_gaps` → GAP Pha A).
 
-**Ràng buộc sơ đồ Mermaid:** mã phải hiển thị được (không lỗi cú pháp); mã node/trạng thái dùng chữ không dấu, nhãn tiếng Việt khai báo riêng (flowchart: `A["Nhãn"]`; stateDiagram: `state "Nhãn" as A`); phần tử nguồn MKT tô khác màu (ví dụ `classDef mkt stroke-dasharray: 5 5`); phần tử ASSUMPTION ghi `(GĐ)` sau tên.
+**Ràng buộc sơ đồ Mermaid:** mã phải hiển thị được (không lỗi cú pháp); mã node/trạng thái dùng chữ không dấu, nhãn tiếng Việt khai báo riêng (flowchart: `A["Nhãn"]`; stateDiagram: `state "Nhãn" as A`); phần tử nguồn MKT tô khác màu (ví dụ `classDef mkt stroke-dasharray: 5 5`); phần tử ASSUMPTION ghi `(suy luận)` sau tên (không dùng «(GĐ)», trùng tiền tố GD-xx giả định của TL-01).
+
+### Quy tắc viết cho người đọc (TL-02 hướng dẫn §7)
+
+Phần Markdown được nhúng nguyên văn thành một chương của SRS, nên viết đúng ngay ở đây; SRS không sửa lại. Quy tắc áp dụng cho phần thân (bảng thông tin đầu tài liệu và lịch sử phiên bản bị bỏ khi nhúng). Đủ tám quy tắc V1–V8 và danh sách cụm cần tìm trước khi xuất: `07-Chuan-tai-lieu/templates/TL-02_huong-dan-lap-rap-SRS.md` §7. Năm điểm hay sai:
+
+- **Người đọc:** 11 nhóm, từ khách hàng, chủ nghiệp vụ tới lập trình viên, kiểm thử, người dùng cuối (danh sách ở mẫu TL-02 §1.2). Viết tiếng Việt thông dụng; tên kỹ thuật chỉ giữ khi người lập trình, kiểm thử cần đúng tên đó (tên bảng, cột, cờ cookie).
+- **Câu dẫn** nói bảng hoặc mục dưới là gì và đọc thế nào, không nói quy trình nội bộ của bên lập: không «nơi duy nhất», «không chép lại», «vòng 1», «brief», «baseline», «hội tụ», số bước Bxx, mã AG-xx. Ghi chú sở hữu, MECE trong khung đầu ra ở trên là hướng dẫn cho Agent, không in ra. Trỏ sang tài liệu khác chỉ ghi mã tài liệu và số mục (vd «RTM <mã tài liệu> (sheet D06_UC)»).
+- **Viết tắt và tiền tố mã:** mọi chữ viết tắt, tiền tố mã, ký hiệu trong tài liệu (ACT, PROC, ENT, MD, AS…) phải có trong `glossary` / `id_legend` của project.json (SRS §1.4) hoặc được giải nghĩa ở câu dẫn ngay trên bảng. Dùng cái mới thì bổ sung vào `glossary` / `id_legend` cùng lúc.
+- **Trạng thái** in ra dạng nhãn thường trong bảng đọc và nhãn sơ đồ (tên trạng thái hiển thị trên giao diện), không in mã HOA_GẠCH_DƯỚI; mã giữ trong JSON.
+- **Một ký hiệu một nghĩa, một khái niệm một tên:** không dùng ký hiệu trùng với tiền tố mã đã có (bước, trạng thái chưa có nguồn ghi «(suy luận)», không «(GĐ)»); tác nhân ghi đúng tên vai trò trên phần mềm ở mọi mục.
 
 ---
 
@@ -299,7 +309,7 @@ Không đưa vào B9: danh sách đầy đủ chức năng hiện có và ma tr�
 
 ```mermaid
 stateDiagram-v2
-  state "Nháp (GĐ)" as Nhap
+  state "Nháp (suy luận)" as Nhap
   state "Chờ duyệt" as ChoDuyet
   state "Đã duyệt" as DaDuyet
   state "Trả lại" as TraLai

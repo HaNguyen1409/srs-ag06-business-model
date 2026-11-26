@@ -1,6 +1,6 @@
 # srs-ag06-business-model
 
-**AG-06** · Agent Node · phiên bản **1.4.2** · giấy phép MIT
+**AG-06** · Agent Node · phiên bản **1.5.0** · giấy phép MIT
 
 > Vietnamese-language Claude skill — one independent, reusable service of the SRS-SOP agent pipeline. Machine-readable contract: [`skill.json`](skill.json).
 
@@ -16,19 +16,19 @@ Skill là một dịch vụ độc lập, ghép lỏng: nhận đầu vào và t
 
 **Skill phía trước (cấp đầu vào):** [`srs-ag05-feature-matrix`](https://github.com/HaNguyen1409/srs-ag05-feature-matrix) `^2.0.0` · [`srs-ag09-demo-feedback-triage`](https://github.com/HaNguyen1409/srs-ag09-demo-feedback-triage) `^1.0.0`
 
-**Skill phía sau (dùng đầu ra):** [`srs-agbp-bpmn-process`](https://github.com/HaNguyen1409/srs-agbp-bpmn-process) `^1.2.0` · [`srs-ag10-functional-spec`](https://github.com/HaNguyen1409/srs-ag10-functional-spec) `^1.0.0`
+**Skill phía sau (dùng đầu ra):** [`srs-agbp-bpmn-process`](https://github.com/HaNguyen1409/srs-agbp-bpmn-process) `^1.3.0` · [`srs-ag10-functional-spec`](https://github.com/HaNguyen1409/srs-ag10-functional-spec) `^1.0.0`
 
 ## Cài đặt
 
 **Claude Code** — clone đúng phiên bản vào thư mục skill:
 
 ```bash
-git clone --branch v1.4.2 https://github.com/HaNguyen1409/srs-ag06-business-model.git ~/.claude/skills/srs-ag06-business-model
+git clone --branch v1.5.0 https://github.com/HaNguyen1409/srs-ag06-business-model.git ~/.claude/skills/srs-ag06-business-model
 ```
 
 Nâng cấp: `git -C ~/.claude/skills/srs-ag06-business-model fetch --tags && git -C ~/.claude/skills/srs-ag06-business-model checkout v<phiên-bản-mới>`.
 
-**claude.ai / Claude Desktop** — tải `srs-ag06-business-model-v1.4.2.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag06-business-model/releases) rồi tải lên ở phần Skills trong cài đặt.
+**claude.ai / Claude Desktop** — tải `srs-ag06-business-model-v1.5.0.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag06-business-model/releases) rồi tải lên ở phần Skills trong cài đặt.
 
 **Cả bộ** — xem [`srs-sop-skills`](https://github.com/HaNguyen1409/srs-sop-skills) (cài toàn bộ skill theo phiên bản đã khoá).
 
