@@ -1,10 +1,10 @@
 # srs-ag06-business-model
 
-**AG-06** · Agent Node · phiên bản **1.5.0** · giấy phép MIT
+**AG-06** · Agent Node · phiên bản **1.7.0** · giấy phép MIT
 
 > Vietnamese-language Claude skill — one independent, reusable service of the SRS-SOP agent pipeline. Machine-readable contract: [`skill.json`](skill.json).
 
-Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); áp delta nghiệp vụ từ vòng 2.
+Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); mỗi cổng rẽ nhánh theo giá trị trên phần mềm phải được chạy thử từng nhánh bằng tài khoản vai trò thật; mọi chuyển giao giữa vai trò (trình, duyệt, trả lại, giao) phải được phân loại vào một quy trình hoặc loại kèm lý do; mọi thực thể, bước quy trình mục tiêu phải có căn cứ REQ hoặc giả định AS; áp delta nghiệp vụ từ vòng 2.
 
 ## Hợp đồng giao tiếp
 
@@ -23,12 +23,12 @@ Skill là một dịch vụ độc lập, ghép lỏng: nhận đầu vào và t
 **Claude Code** — clone đúng phiên bản vào thư mục skill:
 
 ```bash
-git clone --branch v1.5.0 https://github.com/HaNguyen1409/srs-ag06-business-model.git ~/.claude/skills/srs-ag06-business-model
+git clone --branch v1.7.0 https://github.com/HaNguyen1409/srs-ag06-business-model.git ~/.claude/skills/srs-ag06-business-model
 ```
 
 Nâng cấp: `git -C ~/.claude/skills/srs-ag06-business-model fetch --tags && git -C ~/.claude/skills/srs-ag06-business-model checkout v<phiên-bản-mới>`.
 
-**claude.ai / Claude Desktop** — tải `srs-ag06-business-model-v1.5.0.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag06-business-model/releases) rồi tải lên ở phần Skills trong cài đặt.
+**claude.ai / Claude Desktop** — tải `srs-ag06-business-model-v1.7.0.zip` ở trang [Releases](https://github.com/HaNguyen1409/srs-ag06-business-model/releases) rồi tải lên ở phần Skills trong cài đặt.
 
 **Cả bộ** — xem [`srs-sop-skills`](https://github.com/HaNguyen1409/srs-sop-skills) (cài toàn bộ skill theo phiên bản đã khoá).
 

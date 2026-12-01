@@ -1,10 +1,10 @@
 {
   "$schema_version": 1,
   "name": "srs-ag06-business-model",
-  "version": "1.5.0",
+  "version": "1.7.0",
   "node_id": "AG-06",
   "kind": "agent",
-  "summary": "Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); áp…",
+  "summary": "Agent Node AG-06 (Bước 9 SOP viết SRS): dựng mô hình nghiệp vụ sơ bộ gồm tác nhân, use case truy vết REQ và công việc JTBD (JOB) của khách, quy trình, ERD khái niệm, sơ đồ trạng thái Mermaid và quyết định mô hình cần hỏi khi demo; dự án đã có phần mềm dựng UC từ danh mục chức năng hiện có (B5a); mỗ…",
   "repository": "https://github.com/HaNguyen1409/srs-ag06-business-model",
   "license": "MIT",
   "interface": {
